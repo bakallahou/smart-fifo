@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Nov 13 03:39:21 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : de0nano
+Top-level Entity Name : de0nano_top
+Family : Cyclone IV E
+Total logic elements : 142
+    Total combinational functions : 91
+    Dedicated logic registers : 112
+Total registers : 112
+Total pins : 11
+Total virtual pins : 0
+Total memory bits : 256
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1
